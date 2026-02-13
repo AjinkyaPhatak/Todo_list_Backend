@@ -1,4 +1,4 @@
-package Practice_1.Todo_app;
+package Practice_1.Todo_app.controller;
 
 import org.springframework.web.bind.annotation.*;
 
